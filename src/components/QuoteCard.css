@@ -1,0 +1,130 @@
+/* QuoteCard.css */
+
+.quote-card {
+  position: relative;
+  background: linear-gradient(135deg, #14142a 0%, #0e0e1e 100%);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem 3rem;
+  overflow: hidden;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.quote-card::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgba(201, 148, 58, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.quote-mark {
+  font-family: var(--font-display);
+  font-size: 7rem;
+  line-height: 0.6;
+  color: var(--gold-dim);
+  opacity: 0.5;
+  margin-bottom: 0.5rem;
+  user-select: none;
+}
+
+.quote-text {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.quote-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.quote-author {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quote-author-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.quote-category-tag {
+  background: rgba(201, 148, 58, 0.15);
+  color: var(--gold);
+  border: 1px solid rgba(201, 148, 58, 0.25);
+}
+
+.quote-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  padding: 0.45rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all var(--transition);
+  letter-spacing: 0.03em;
+}
+
+.btn-ghost:hover {
+  border-color: var(--gold-dim);
+  color: var(--gold-light);
+  background: rgba(201, 148, 58, 0.08);
+}
+
+.btn-gold {
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-md);
+  color: #0a0806;
+  padding: 0.45rem 1.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all var(--transition);
+  letter-spacing: 0.04em;
+}
+
+.btn-gold:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  transform: translateY(-1px);
+}
+
+.quote-counter {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.quote-loading {
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 2rem 0;
+}

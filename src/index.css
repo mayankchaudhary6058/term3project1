@@ -1,0 +1,94 @@
+/* ============================================================
+   index.css — Global styles for Daily Momentum dashboard
+   Design: Dark editorial / luxury minimal aesthetic
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-base:        #08080e;
+  --bg-surface:     #0f0f18;
+  --bg-card:        #141420;
+  --bg-card-hover:  #1a1a2c;
+  --bg-input:       #1e1e2e;
+
+  --gold:           #c9943a;
+  --gold-light:     #e8b96a;
+  --gold-dim:       #8a6428;
+
+  --text-primary:   #f0ede6;
+  --text-secondary: #8a8898;
+  --text-muted:     #4a4a60;
+
+  --border:         rgba(255, 255, 255, 0.07);
+  --border-gold:    rgba(201, 148, 58, 0.3);
+
+  --green:  #4ade80;
+  --red:    #f87171;
+  --blue:   #60a5fa;
+  --purple: #a78bfa;
+  --amber:  #f59e0b;
+
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  18px;
+  --radius-xl:  24px;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+
+  --transition: 0.2s ease;
+}
+
+html, body {
+  height: 100%;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 3px; }
+
+/* Utility classes */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  transition: border-color var(--transition), background var(--transition);
+}
+
+.card:hover {
+  border-color: var(--border-gold);
+  background: var(--bg-card-hover);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+}

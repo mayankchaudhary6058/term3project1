@@ -1,0 +1,116 @@
+/* QuoteList.css */
+
+.quote-list-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.qlist-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.qlist-select {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  padding: 0.45rem 0.85rem;
+  outline: none;
+  cursor: pointer;
+  transition: border-color var(--transition);
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%234a4a60' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.65rem center;
+  padding-right: 2rem;
+}
+
+.qlist-select:focus {
+  border-color: var(--gold-dim);
+}
+
+.qlist-select option {
+  background: var(--bg-card);
+}
+
+.qlist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.qlist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--border);
+  animation: slideUp 0.3s ease both;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.qlist-item:last-child {
+  border-bottom: none;
+}
+
+.qlist-number {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-style: italic;
+  min-width: 24px;
+  margin-top: 2px;
+}
+
+.qlist-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.qlist-text {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  line-height: 1.55;
+  font-style: italic;
+  font-family: var(--font-display);
+}
+
+.qlist-author {
+  font-size: 0.73rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.qlist-category {
+  background: rgba(201, 148, 58, 0.1);
+  color: var(--gold);
+  border: 1px solid rgba(201, 148, 58, 0.2);
+  font-size: 0.6rem;
+  flex-shrink: 0;
+  margin-top: 3px;
+  height: fit-content;
+}
+
+.qlist-empty {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-style: italic;
+  text-align: center;
+  padding: 1.5rem 0;
+}
